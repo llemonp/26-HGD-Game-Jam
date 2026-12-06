@@ -4,7 +4,7 @@ if (fade_state == 1) {
 	
 	if (fade_alpha >= 1) {
 		fade_alpha = 1;
-		room_goto(rm_storage); // Move to the next transition stage
+		room_goto(target_room); // Move to the next transition stage
 	}
 }
 

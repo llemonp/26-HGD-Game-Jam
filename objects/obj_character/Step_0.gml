@@ -1,5 +1,9 @@
 /// @description Player movement
 
+if (is_transitioning) {
+	exit;
+}
+
 // Calculate movement
 vx = ((moveRight - moveLeft) * walkSpeed);
 
@@ -13,22 +17,31 @@ if (vx != 0) {
 	x += vx;
 }
 
-x = clamp(x, 0, room_width - sprite_get_width(sprite_index));
-
-if (is_transitioning) {
-	exit;
+if (room == rm_storage) {
+	x = clamp(x, 0, 1000);
 }
 
-// Room transition to the storage
-if (room == rm_kitchen && x >= (room_width - sprite_get_width(sprite_index)) * 0.9 && !is_transitioning) {
+else {
+	x = clamp(x, 0, room_width - sprite_get_width(sprite_index));
+}
+
+
+// Room transition - kitchen to storage
+if (room == rm_kitchen && x >= (room_width - sprite_get_width(sprite_index)) && !is_transitioning) {
 	is_transitioning = true;
 	
 	with (obj_fade) {
+		target_room = rm_storage;
 		fade_state = 1;
 	}
 }
 
-// Set the entry position in storage
-if (room == rm_storage) {
-	x = 100;
+// Room transition - storage to kitchen
+if (room == rm_storage && x <= 90 && !is_transitioning) {
+	is_transitioning = true;
+	
+	with (obj_fade) {
+		target_room = rm_kitchen;
+		fade_state = 1;
+	}
 }
