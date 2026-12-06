@@ -22,6 +22,10 @@ if (keyboard_check_pressed(ord("E"))) {
 
     // Print the result in the Output window so you can test it
     show_debug_message(layers[current] + ": " + result);
+	
+	array_push(dropped, layers[current]); // remember which ingredient lands
+	if (result == "perfect") array_push(offsets, 0);
+	else array_push(offsets, marker - 50);
 
     // Move on to the next layer
     current += 1;

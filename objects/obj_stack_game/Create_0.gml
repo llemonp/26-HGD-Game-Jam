@@ -6,3 +6,5 @@ zone = 12;          // half the width of the green zone (12 means 38 to 62 out o
 dir = 1;
 score_total = 0;   // adds up points from each drop (perfect 2, good 1, sloppy 0)
 if (!variable_global_exists("strikes")) global.strikes = 0; // sets up a strike counter so it doesn't reset to 0 everytime you trigger the game.
+dropped = [];   // a list of the ingredients that have landed so far
+offsets = [];   // how far off-centre each one landed
