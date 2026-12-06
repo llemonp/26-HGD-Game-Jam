@@ -1,4 +1,7 @@
 if (fries_collected >= fries_required) {
+	fries_pack_added = true;
+	global.fries_count += 1;
+	show_debug_message("Fries packs: " + string(global.fries_count));
     room_goto(global.return_room);
 }
 
@@ -14,7 +17,7 @@ x += move * move_speed;
 
 if (fries_collected >= fries_required) {
     // Player has collected enough fries
-    // Add your completion behavior here
+    // Save the total fries collected
 }
 
 // Keep bucket inside room
