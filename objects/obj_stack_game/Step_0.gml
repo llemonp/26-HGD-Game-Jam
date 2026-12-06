@@ -1,3 +1,9 @@
+if (finished) {
+	wait += 1;
+	if (wait >= 90) room_goto(rm_kitchen);
+	exit;
+}
+
 // Move the marker along the bar
 marker += marker_speed * dir;
 
@@ -52,6 +58,6 @@ if (keyboard_check_pressed(ord("E"))) {
         // Print the results so you can test them
         show_debug_message("Burger: " + global.burger_rating + " (" + string(score_total) + "/8), strikes: " + string(global.strikes));
 
-        room_goto(rm_kitchen);
+        finished = true;
     }
 }
