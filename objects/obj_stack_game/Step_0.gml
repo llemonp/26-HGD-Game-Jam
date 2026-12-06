@@ -59,5 +59,6 @@ if (keyboard_check_pressed(ord("E"))) {
         show_debug_message("Burger: " + global.burger_rating + " (" + string(score_total) + "/8), strikes: " + string(global.strikes));
 
         finished = true;
+		global.burger_count += 1;   // the player now has a burger ready to serve
     }
 }
