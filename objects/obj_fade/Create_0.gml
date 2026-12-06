@@ -1,4 +1,5 @@
 fade_speed = 0.05;
+target_room = noone;
 
 if (room == rm_storage) {
 	fade_alpha = 1;
