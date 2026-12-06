@@ -1,5 +1,7 @@
 
 /// @description Player movement
+// Don't run movement while in the first-person grill room
+if (room == rm_grill) exit;
 
 // Stop movement during transitions
 if (is_transitioning) {
@@ -19,7 +21,7 @@ var half_width = (sprite_get_width(sprite_index) * abs(image_xscale)) / 2;
 
 // Transition positions
 var kitchen_exit = room_width - half_width - 50;
-var storage_exit = half_width - 30;
+var storage_exit = -100;
 
 // KITCHEN: Move RIGHT -> STORAGE
 if (room == rm_kitchen && moveRight && x >= kitchen_exit) {
@@ -91,7 +93,7 @@ switch (facing) {
     case "left":
         sprite_index = (is_walking && walk_frame == 1)
             ? facing_left_walk
-            : facing_left
+            : facing_left;
         break;
 
     case "right":
