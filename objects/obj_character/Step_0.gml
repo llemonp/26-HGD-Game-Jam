@@ -7,11 +7,6 @@ if (is_transitioning) {
 // Calculate movement
 vx = ((moveRight - moveLeft) * walkSpeed);
 
-// If idle
-if (vx == 0) {
-	
-}
-
 // If moving
 if (vx != 0) {
 	x += vx;
