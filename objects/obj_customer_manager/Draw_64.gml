@@ -7,7 +7,7 @@ if (instance_exists(obj_fade)) {
 
 draw_set_alpha(1 - fade);
 
-if (room == rm_game_over || room == rm_grill) {
+if (room == rm_game_over || room == rm_grill || room == rm_fry_game) {
 	exit;
 }
 

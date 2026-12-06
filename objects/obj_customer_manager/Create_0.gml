@@ -4,7 +4,7 @@ customer_active = false;
 arrival_delay = 1;
 arrival_timer = 0;
 
-cooking_time_limit = 5;
+cooking_time_limit = 60;
 cooking_time_remaining = 0;
 
 customer_served = 0;
@@ -15,3 +15,6 @@ zombie_type = "solo";
 
 complete_order = false;
 game_over_started = false;
+
+needs_burger = false;
+needs_fries = false;

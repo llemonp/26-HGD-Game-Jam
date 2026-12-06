@@ -10,6 +10,17 @@ if (!customer_active) {
 		customer_active = true;
 		complete_order = false;
 		
+		// Generate random order
+		var order_type = irandom(2);
+
+		needs_burger = (order_type == 0 || order_type == 2);
+		needs_fries = (order_type == 1 || order_type == 2);
+		
+		// testing
+		show_debug_message("Burger needs: " + string(needs_burger));
+		show_debug_message("Fries needs: " + string(needs_fries));
+		
+		
 		cooking_time_remaining = cooking_time_limit;
 		
 		// Reset for the next customer

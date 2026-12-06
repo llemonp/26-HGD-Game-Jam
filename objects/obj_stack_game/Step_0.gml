@@ -32,6 +32,10 @@ if (keyboard_check_pressed(ord("E"))) {
 
     // After the last layer (the bun), rate the burger and go back to the kitchen
     if (current >= array_length(layers)) {
+		
+		// Update the count of burger made
+		global.burger_count += 1;
+		show_debug_message("Burgers: " + string(global.burger_count));
 
         // Turn the total points (0 to 8) into a rating
         if (score_total >= 7) global.burger_rating = "great";

@@ -34,6 +34,7 @@
     {"id":{"name":"obj_bucket","path":"objects/obj_bucket/obj_bucket.yy",},},
     {"id":{"name":"obj_character","path":"objects/obj_character/obj_character.yy",},},
     {"id":{"name":"obj_clock","path":"objects/obj_clock/obj_clock.yy",},},
+    {"id":{"name":"obj_counter","path":"objects/obj_counter/obj_counter.yy",},},
     {"id":{"name":"obj_customer_manager","path":"objects/obj_customer_manager/obj_customer_manager.yy",},},
     {"id":{"name":"obj_deep_fryer","path":"objects/obj_deep_fryer/obj_deep_fryer.yy",},},
     {"id":{"name":"obj_fade","path":"objects/obj_fade/obj_fade.yy",},},
