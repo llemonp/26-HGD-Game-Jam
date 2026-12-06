@@ -28,5 +28,5 @@ if (room == rm_kitchen) {
 facing = "down";
 walk_timer = 0;
 walk_frame = 0;
-animation_speed = 2;
+animation_speed = 1;
 is_walking = false;
