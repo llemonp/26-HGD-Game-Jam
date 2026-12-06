@@ -1,4 +1,4 @@
-/// @description My first code
+/// @description
 
 // Variables
 walkSpeed = 16;
