@@ -1,5 +1,5 @@
 // Bucket movement settings
-move_speed = 8;
+move_speed = 15;
 
 // Fry collection
 fries_collected = 0;
