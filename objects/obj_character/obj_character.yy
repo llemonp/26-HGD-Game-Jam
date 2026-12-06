@@ -36,9 +36,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_character",
-    "path":"sprites/spr_character/spr_character.yy",
+    "name":"front",
+    "path":"sprites/front/front.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"front",
+    "path":"sprites/front/front.yy",
+  },
   "visible":true,
 }
