@@ -33,11 +33,8 @@
     {"id":{"name":"obj_box","path":"objects/obj_box/obj_box.yy",},},
     {"id":{"name":"obj_bucket","path":"objects/obj_bucket/obj_bucket.yy",},},
     {"id":{"name":"obj_character","path":"objects/obj_character/obj_character.yy",},},
-<<<<<<< HEAD
     {"id":{"name":"obj_deep_fryer","path":"objects/obj_deep_fryer/obj_deep_fryer.yy",},},
-=======
     {"id":{"name":"obj_clock","path":"objects/obj_clock/obj_clock.yy",},},
->>>>>>> e0acce0c43e7b302aea5d041d8295f28a54cec60
     {"id":{"name":"obj_fade","path":"objects/obj_fade/obj_fade.yy",},},
     {"id":{"name":"obj_fry_spawner","path":"objects/obj_fry_spawner/obj_fry_spawner.yy",},},
     {"id":{"name":"obj_fry","path":"objects/obj_fry/obj_fry.yy",},},
