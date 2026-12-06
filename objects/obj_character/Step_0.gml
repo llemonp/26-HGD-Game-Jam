@@ -1,5 +1,5 @@
 /// @description Player movement
-
+if (room == rm_grill) exit;
 if (is_transitioning) {
 	exit;
 }

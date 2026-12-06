@@ -29,7 +29,9 @@
     {"id":{"name":"obj_box","path":"objects/obj_box/obj_box.yy",},},
     {"id":{"name":"obj_character","path":"objects/obj_character/obj_character.yy",},},
     {"id":{"name":"obj_fade","path":"objects/obj_fade/obj_fade.yy",},},
+    {"id":{"name":"obj_grill","path":"objects/obj_grill/obj_grill.yy",},},
     {"id":{"name":"obj_loading","path":"objects/obj_loading/obj_loading.yy",},},
+    {"id":{"name":"rm_grill","path":"rooms/rm_grill/rm_grill.yy",},},
     {"id":{"name":"rm_kitchen","path":"rooms/rm_kitchen/rm_kitchen.yy",},},
     {"id":{"name":"rm_storage","path":"rooms/rm_storage/rm_storage.yy",},},
     {"id":{"name":"spr_bg_kidnap","path":"sprites/spr_bg_kidnap/spr_bg_kidnap.yy",},},
@@ -44,6 +46,7 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_kitchen","path":"rooms/rm_kitchen/rm_kitchen.yy",},},
     {"roomId":{"name":"rm_storage","path":"rooms/rm_storage/rm_storage.yy",},},
+    {"roomId":{"name":"rm_grill","path":"rooms/rm_grill/rm_grill.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
