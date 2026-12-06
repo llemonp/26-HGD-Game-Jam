@@ -10,6 +10,7 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"character sprites","folderPath":"folders/Sprites/character sprites.yy","name":"character sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Object","folderPath":"folders/Object.yy","name":"Object","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Room","folderPath":"folders/Room.yy","name":"Room","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -22,7 +23,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"game jam",
   "resources":[
@@ -34,6 +35,16 @@
     {"id":{"name":"rm_grill","path":"rooms/rm_grill/rm_grill.yy",},},
     {"id":{"name":"rm_kitchen","path":"rooms/rm_kitchen/rm_kitchen.yy",},},
     {"id":{"name":"rm_storage","path":"rooms/rm_storage/rm_storage.yy",},},
+    {"id":{"name":"back_left_step","path":"sprites/back_left_step/back_left_step.yy",},},
+    {"id":{"name":"back_right_step","path":"sprites/back_right_step/back_right_step.yy",},},
+    {"id":{"name":"back","path":"sprites/back/back.yy",},},
+    {"id":{"name":"face_right","path":"sprites/face_right/face_right.yy",},},
+    {"id":{"name":"facing_left_walk","path":"sprites/facing_left_walk/facing_left_walk.yy",},},
+    {"id":{"name":"facing_left","path":"sprites/facing_left/facing_left.yy",},},
+    {"id":{"name":"facing_right_walk","path":"sprites/facing_right_walk/facing_right_walk.yy",},},
+    {"id":{"name":"front_left_step","path":"sprites/front_left_step/front_left_step.yy",},},
+    {"id":{"name":"front_right_step","path":"sprites/front_right_step/front_right_step.yy",},},
+    {"id":{"name":"front","path":"sprites/front/front.yy",},},
     {"id":{"name":"spr_bg_kidnap","path":"sprites/spr_bg_kidnap/spr_bg_kidnap.yy",},},
     {"id":{"name":"spr_bg_kitchen","path":"sprites/spr_bg_kitchen/spr_bg_kitchen.yy",},},
     {"id":{"name":"spr_bg_storage","path":"sprites/spr_bg_storage/spr_bg_storage.yy",},},
