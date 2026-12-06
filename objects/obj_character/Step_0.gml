@@ -60,3 +60,43 @@ if (room == rm_storage) {
 else {
     x = clamp(x, half_width - 300, kitchen_exit);
 }
+
+// Determine facing direction
+if (vx < 0) {
+    facing = "left";
+}
+else if (vx > 0) {
+    facing = "right";
+}
+
+// Check if player is walking
+is_walking = (vx != 0);
+
+// Update walking animation
+if (is_walking) {
+    walk_timer++;
+
+    if (walk_timer >= animation_speed) {
+        walk_timer = 0;
+        walk_frame = 1 - walk_frame;
+    }
+}
+else {
+    walk_timer = 0;
+    walk_frame = 0;
+}
+
+// Select walking sprite
+switch (facing) {
+    case "left":
+        sprite_index = (is_walking && walk_frame == 1)
+            ? facing_left_walk
+            : facing_left
+        break;
+
+    case "right":
+        sprite_index = (is_walking && walk_frame == 1)
+            ? facing_right_walk
+            : face_right;
+        break;
+}

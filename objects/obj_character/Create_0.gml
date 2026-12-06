@@ -23,3 +23,10 @@ if (room == rm_storage) {
 if (room == rm_kitchen) {
 	x = room_width - sprite_get_width(sprite_index) - 50;
 }
+
+// Walking animation variables
+facing = "down";
+walk_timer = 0;
+walk_frame = 0;
+animation_speed = 2;
+is_walking = false;
