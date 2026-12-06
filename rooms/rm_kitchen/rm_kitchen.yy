@@ -8,6 +8,7 @@
   "instanceCreationOrder":[
     {"name":"inst_D1C4B78","path":"rooms/rm_kitchen/rm_kitchen.yy",},
     {"name":"inst_6C97E430","path":"rooms/rm_kitchen/rm_kitchen.yy",},
+    {"name":"inst_6FF5AFF8","path":"rooms/rm_kitchen/rm_kitchen.yy",},
     {"name":"inst_4BC15849","path":"rooms/rm_kitchen/rm_kitchen.yy",},
     {"name":"inst_448FEBCB","path":"rooms/rm_kitchen/rm_kitchen.yy",},
   ],
@@ -21,7 +22,12 @@
         {"$GMRInstance":"v4","%Name":"inst_448FEBCB","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_448FEBCB","objectId":{"name":"obj_deep_fryer","path":"objects/obj_deep_fryer/obj_deep_fryer.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":0.8,"x":490.0,"y":288.0,},
 =======
         {"$GMRInstance":"v4","%Name":"inst_4BC15849","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4BC15849","objectId":{"name":"obj_grill","path":"objects/obj_grill/obj_grill.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":160.0,"y":352.0,},
+<<<<<<< HEAD
 >>>>>>> 7e631bc5fb616f1c6f1194846e5e5394f2ff45cc
+=======
+        {"$GMRInstance":"v4","%Name":"inst_6FF5AFF8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6FF5AFF8","objectId":{"name":"obj_clock","path":"objects/obj_clock/obj_clock.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":-96.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4BC15849","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4BC15849","objectId":{"name":"obj_grill","path":"objects/obj_grill/obj_grill.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.5,"scaleY":2.5,"x":192.0,"y":352.0,},
+>>>>>>> e0acce0c43e7b302aea5d041d8295f28a54cec60
       ],"layers":[],"name":"Instance","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_bg_kitchen","path":"sprites/spr_bg_kitchen/spr_bg_kitchen.yy",},"stretch":true,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
