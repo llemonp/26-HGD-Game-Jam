@@ -6,6 +6,10 @@ if (!shift_finished) {
 	
 	image_index = min(2, floor(progress * 3));
 	
+	if (room == rm_grill) {
+		instance_destroy();
+	}
+	
 	if (shift_elapsed >= shift_duration) {
 		shift_finished = true;
 		image_index = 3;

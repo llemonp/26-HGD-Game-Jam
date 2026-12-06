@@ -20,8 +20,8 @@ x += vx;
 var half_width = (sprite_get_width(sprite_index) * abs(image_xscale)) / 2;
 
 // Transition positions
-var kitchen_exit = room_width - half_width - 50;
-var storage_exit = -100;
+var kitchen_exit = room_width - half_width;
+var storage_exit = -45;
 
 // KITCHEN: Move RIGHT -> STORAGE
 if (room == rm_kitchen && moveRight && x >= kitchen_exit) {
