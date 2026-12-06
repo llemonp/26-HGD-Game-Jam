@@ -1,7 +1,7 @@
 
 /// @description Player movement
 // Don't run movement while in the first-person grill room
-if (room == rm_grill) exit;
+if (room == rm_grill || room == rm_fry_game || room == rm_window) exit;
 
 // Stop movement during transitions
 if (is_transitioning) {
