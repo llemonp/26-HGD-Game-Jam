@@ -7,6 +7,10 @@ if (instance_exists(obj_fade)) {
 
 draw_set_alpha(1 - fade);
 
+if (room == rm_game_over || room == rm_grill) {
+	exit;
+}
+
 // Cooking timer display when zombie is active
 if (customer_active) {
 	var progress = cooking_time_remaining / cooking_time_limit;
@@ -61,3 +65,4 @@ if (customer_active) {
 }
 
  draw_set_alpha(1);
+ 

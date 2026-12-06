@@ -8,6 +8,7 @@ if (!customer_active) {
 	if (arrival_timer >= arrival_delay) {
 		
 		customer_active = true;
+		complete_order = false;
 		
 		cooking_time_remaining = cooking_time_limit;
 		
@@ -23,7 +24,9 @@ else {
 	
 	cooking_time_remaining -= dt;
 	
-	if (cooking_time_remaining <= 0) {
+	
+	// If not complete order
+	if (cooking_time_remaining <= 0 && !complete_order && !game_over_started) {
 		
 		cooking_time_remaining = 0;
 		
@@ -31,6 +34,16 @@ else {
 		
 		customer_active = false;
 		
+		game_over_started = true;
+		
+		with (obj_fade) {
+			target_room = rm_game_over;
+			fade_state = 1;
+		}
+		
+		with (obj_character) {
+			instance_destroy();
+		}
 		
 	}
 }

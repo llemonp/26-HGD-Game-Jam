@@ -6,7 +6,7 @@ if (!shift_finished) {
 	
 	image_index = min(2, floor(progress * 3));
 	
-	if (room == rm_grill) {
+	if (room == rm_grill || room == rm_game_over) {
 		instance_destroy();
 	}
 	
