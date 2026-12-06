@@ -15,3 +15,11 @@ image_yscale = 1.25;
 
 is_transitioning = false;
 inventory = [];
+
+if (room == rm_storage) {
+	x = 100;
+}
+
+if (room == rm_kitchen) {
+	x = room_width - sprite_get_width(sprite_index) - 50;
+}
