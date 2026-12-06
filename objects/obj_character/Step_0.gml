@@ -1,11 +1,7 @@
 
 /// @description Player movement
-<<<<<<< HEAD
 
 // Stop movement during transitions
-=======
-if (room == rm_grill) exit;
->>>>>>> c23e70ee5bad68ed68e107d3b51c576246873d6a
 if (is_transitioning) {
     exit;
 }

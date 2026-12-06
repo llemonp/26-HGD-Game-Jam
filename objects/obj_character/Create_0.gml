@@ -11,7 +11,7 @@ moveUp = 0;
 moveDown = 0;
 
 image_xscale = .4;
-image_yscale = .4;
+image_yscale = ;
 
 is_transitioning = false;
 inventory = [];
