@@ -1,0 +1,2 @@
+ingredient = "patty";
+near = false;

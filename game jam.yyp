@@ -23,10 +23,11 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"game jam",
   "resources":[
+    {"id":{"name":"obj_box","path":"objects/obj_box/obj_box.yy",},},
     {"id":{"name":"obj_character","path":"objects/obj_character/obj_character.yy",},},
     {"id":{"name":"obj_fade","path":"objects/obj_fade/obj_fade.yy",},},
     {"id":{"name":"obj_loading","path":"objects/obj_loading/obj_loading.yy",},},
@@ -47,6 +48,7 @@
     {"id":{"name":"spr_character_front","path":"sprites/spr_character_front/spr_character_front.yy",},},
     {"id":{"name":"spr_character","path":"sprites/spr_character/spr_character.yy",},},
     {"id":{"name":"spr_loading","path":"sprites/spr_loading/spr_loading.yy",},},
+    {"id":{"name":"spr_trigger","path":"sprites/spr_trigger/spr_trigger.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
