@@ -1,7 +1,7 @@
 fade_speed = 0.05;
 target_room = noone;
 
-if (room == rm_storage) {
+if (room == rm_storage || room == rm_game_over) {
 	fade_alpha = 1;
 	fade_state = 3;
 }

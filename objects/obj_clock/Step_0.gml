@@ -9,5 +9,17 @@ if (!shift_finished) {
 	if (shift_elapsed >= shift_duration) {
 		shift_finished = true;
 		image_index = 3;
+		
+		with (obj_fade) {
+			target_room = rm_game_over;
+			fade_state = 1;
+		}
+		
+		// Remove the persistent clock and player
+		with (obj_character) {
+		    instance_destroy();
+		}
+		
+		instance_destroy();
 	}
 }
