@@ -30,7 +30,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"game jam",
   "resources":[
@@ -80,6 +80,7 @@
     {"id":{"name":"front_right_step","path":"sprites/front_right_step/front_right_step.yy",},},
     {"id":{"name":"front","path":"sprites/front/front.yy",},},
     {"id":{"name":"fry_carton","path":"sprites/fry_carton/fry_carton.yy",},},
+    {"id":{"name":"potato","path":"sprites/potato/potato.yy",},},
     {"id":{"name":"single_fry","path":"sprites/single_fry/single_fry.yy",},},
     {"id":{"name":"spr_arrow","path":"sprites/spr_arrow/spr_arrow.yy",},},
     {"id":{"name":"spr_bg_game_over","path":"sprites/spr_bg_game_over/spr_bg_game_over.yy",},},
