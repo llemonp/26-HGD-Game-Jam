@@ -1,9 +1,13 @@
-// Stop here if the tutorial is already finished or skipped
-if (global.tutorial_done) exit;
+// Once the tutorial is over, just count down the pop-up timer
+if (global.tutorial_done) {
+    if (survive_timer > 0) survive_timer -= 1;
+    exit;
+}
 
 // Press T to skip the whole tutorial
 if (keyboard_check_pressed(ord("T"))) {
     global.tutorial_done = true;
+	survive_timer = 150;   // show the pop-up for about 2.5 seconds
 }
 
 // Step 0 -> 1: the player opened the window
@@ -44,4 +48,12 @@ if (global.tutorial_step == 5 && room == rm_fry_game) {
 // Step 6 -> 7: the player returns to the window
 if (global.tutorial_step == 6 && room == rm_window) {
     global.tutorial_step = 7;
+}
+
+// Step 7 -> done: the order was served, so the tutorial is finished
+if (global.tutorial_step == 7 && instance_exists(obj_customer_manager)) {
+    if (obj_customer_manager.complete_order || !obj_customer_manager.customer_active) {
+        global.tutorial_done = true;
+		survive_timer = 150;   // show the pop-up for about 2.5 seconds
+    }
 }

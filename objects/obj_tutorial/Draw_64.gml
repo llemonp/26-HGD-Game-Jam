@@ -1,5 +1,33 @@
-// Hide the tutorial once it's finished or skipped
-if (global.tutorial_done) exit;
+// Once the tutorial is over, show the scary pop-up while the timer runs, then nothing
+if (global.tutorial_done) {
+    if (survive_timer > 0) {
+
+        // Shake: move the text a few random pixels each frame
+        var shake_x = irandom_range(-4, 4);
+        var shake_y = irandom_range(-4, 4);
+
+        var mid_x = display_get_gui_width() / 2 + shake_x;
+        var mid_y = display_get_gui_height() / 2 + shake_y;
+        var text_size = 4;
+
+        draw_set_alpha(1);
+        draw_set_font(-1);
+        draw_set_halign(fa_center);
+        draw_set_valign(fa_middle);
+
+        // Black shadow so it stands out on any background
+        draw_set_colour(c_black);
+        draw_text_transformed(mid_x + 4, mid_y + 4, "Now, SURVIVE THE SHIFT!", text_size, text_size, 0);
+
+        // Blood red text on top
+        draw_set_colour(c_red);
+        draw_text_transformed(mid_x, mid_y, "Now, SURVIVE THE SHIFT!", text_size, text_size, 0);
+
+        draw_set_halign(fa_left);
+        draw_set_valign(fa_top);
+    }
+    exit;
+}
 
 // Only show the tutorial in the kitchen, storage, and window
 if (room != rm_kitchen && room != rm_storage && room != rm_window) exit;
@@ -24,8 +52,14 @@ draw_sprite_ext(spr_tutorial_skip, 0, 20, screen_h - skip_h - 20, skip_size, ski
 // Pick the instruction for the current step
 var msg = "";
 if (global.tutorial_step == 0) msg = "A zombie is here! Press E at the counter to check window.";
-if (global.tutorial_step == 1) msg = "Use A and D to go right to the storage room.";
-if (global.tutorial_step == 2) msg = "Press E on the boxes to grab the needed ingredients.";
+
+// Step 1: one message while still in the window, another once they leave it
+if (global.tutorial_step == 1) {
+    if (room == rm_window) msg = "Order received, top right. Press Q to exit!";
+    else msg = "Use A and D to go right to the storage room.";
+}
+
+if (global.tutorial_step == 2) msg = "Press E on the boxes to grab a patty, bun, lettuce, and cheese.";
 if (global.tutorial_step == 3) msg = "Go back to the kitchen and press E at the grill to cook!";
 if (global.tutorial_step == 4) msg = "Now go back to storage and grab a potato.";
 if (global.tutorial_step == 5) msg = "Press E at the fryer to make fries!";
