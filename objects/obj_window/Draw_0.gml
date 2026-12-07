@@ -10,3 +10,6 @@ draw_set_colour(c_white);    // white text
 
 // Draw the reminder 1.5 times bigger
 draw_text_transformed(room_width - from_right, from_top, "Press Q to go back", 1.5, 1.5, 0);
+// Remind the player how to submit food
+draw_set_color(c_yellow);
+draw_text_transformed(room_width / 2, 20, "Press E to give the food", 1, 1, 0);
