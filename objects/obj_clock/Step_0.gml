@@ -18,6 +18,11 @@ if (!shift_finished) {
 		
 		// Remove the persistent clock and player
 		with (obj_character) {
+		// Stop zombies and hide the UI during the winning scenes
+		with (obj_customer_manager) instance_destroy();
+		with (obj_inventory) instance_destroy();
+		with (obj_zombie_alert) instance_destroy();
+		with (obj_tutorial) instance_destroy();
 		    instance_destroy();
 		}
 		

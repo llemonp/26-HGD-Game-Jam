@@ -38,6 +38,7 @@
   "resources":[
     {"id":{"name":"fnt_receipt","path":"fonts/fnt_receipt/fnt_receipt.yy",},},
     {"id":{"name":"obj_arrow","path":"objects/obj_arrow/obj_arrow.yy",},},
+    {"id":{"name":"obj_auto_scene","path":"objects/obj_auto_scene/obj_auto_scene.yy",},},
     {"id":{"name":"obj_box","path":"objects/obj_box/obj_box.yy",},},
     {"id":{"name":"obj_bucket","path":"objects/obj_bucket/obj_bucket.yy",},},
     {"id":{"name":"obj_character","path":"objects/obj_character/obj_character.yy",},},
