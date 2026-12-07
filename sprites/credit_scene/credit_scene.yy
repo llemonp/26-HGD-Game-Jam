@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"credit_scene",
   "bboxMode":0,
-  "bbox_bottom":239,
+  "bbox_bottom":600,
   "bbox_left":0,
-  "bbox_right":399,
+  "bbox_right":999,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f0029ee8-dfd3-45c0-8ff7-4785ac459af0","name":"f0029ee8-dfd3-45c0-8ff7-4785ac459af0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"47a5ca65-07b3-42df-8b8f-e924c327f272","name":"47a5ca65-07b3-42df-8b8f-e924c327f272","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":240,
+  "height":601,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"f521839d-fd0e-428b-8836-7f0e58c4a1e1","blendMode":0,"displayName":"default","isLocked":false,"name":"f521839d-fd0e-428b-8836-7f0e58c4a1e1","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"bb010679-3619-47fa-b225-1afd8712a01f","blendMode":0,"displayName":"default","isLocked":false,"name":"bb010679-3619-47fa-b225-1afd8712a01f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"credit_scene",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f0029ee8-dfd3-45c0-8ff7-4785ac459af0","path":"sprites/credit_scene/credit_scene.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"cc0dd28b-a309-4920-873d-63c8c53ab62e","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"47a5ca65-07b3-42df-8b8f-e924c327f272","path":"sprites/credit_scene/credit_scene.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ca2b7b00-25e6-4220-bfca-521b6df41f65","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":400,
+  "width":1000,
 }
