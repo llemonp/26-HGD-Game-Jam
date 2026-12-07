@@ -10,6 +10,24 @@ if (keyboard_check_pressed(ord("T"))) {
     survive_timer = 150;   // show the pop-up for about 2.5 seconds
 }
 
+// Clicking the skip picture also skips the tutorial
+// (these numbers must match where the Draw GUI event draws it)
+var skip_size = 0.4;
+var skip_w = sprite_get_width(spr_tutorial_skip) * skip_size;
+var skip_h = sprite_get_height(spr_tutorial_skip) * skip_size;
+var skip_x = 20;
+var skip_y = display_get_gui_height() - skip_h - 20;
+
+// Where the mouse is on the screen
+var mx = device_mouse_x_to_gui(0);
+var my = device_mouse_y_to_gui(0);
+
+// If they click inside the skip picture, skip the tutorial
+if (mouse_check_button_pressed(mb_left) && mx >= skip_x && mx <= skip_x + skip_w && my >= skip_y && my <= skip_y + skip_h) {
+    global.tutorial_done = true;
+    survive_timer = 150;   // show the pop-up for about 2.5 seconds
+}
+
 // Step 0 -> 1: the player opened the window
 if (global.tutorial_step == 0 && room == rm_window) {
     global.tutorial_step = 1;

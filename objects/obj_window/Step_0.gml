@@ -27,9 +27,11 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
         obj_customer_manager.receipt_needs_stamp = true;
 		obj_customer_manager.arrival_timer = 0;
 		
-		// Finish tutorial after successfully serving the zombie
+		// Finish tutorial after successfully serving the zombie, and show the pop-up
 		if (global.tutorial_step == 7) {
 		    global.tutorial_done = true;
+		    obj_tutorial.survive_timer = 150;   // show "SURVIVE THE SHIFT" for about 2.5 seconds
+		}
 		}
 
         show_debug_message("Food served!");
@@ -37,4 +39,3 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
     else {
         show_debug_message("You don't have the food yet!");
     }
-}
