@@ -15,8 +15,14 @@ if (!customer_active && !receipt_needs_stamp) {
 		required_fries = irandom(3);
 		
 		// Make sure the zombie orders at least one item
-		if (required_burger == 0 & required_fries == 0) {
+		if (required_burger == 0 && required_fries == 0) {
 			required_burger = 1;
+		}
+		
+				// During the tutorial, zombies only order one burger, so the tutorial steps match
+		if (variable_global_exists("tutorial_done") && !global.tutorial_done) {
+			required_burger = 1;
+			required_fries = 1;
 		}
 		
 		

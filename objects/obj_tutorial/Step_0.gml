@@ -1,0 +1,42 @@
+// Stop here if the tutorial is already finished or skipped
+if (global.tutorial_done) exit;
+
+// Press T to skip the whole tutorial
+if (keyboard_check_pressed(ord("T"))) {
+    global.tutorial_done = true;
+}
+
+// Step 0 -> 1: the player opened the window
+if (global.tutorial_step == 0 && room == rm_window) {
+    global.tutorial_step = 1;
+}
+
+// Step 1 -> 2: the player walked into the storage room
+if (global.tutorial_step == 1 && room == rm_storage) {
+    global.tutorial_step = 2;
+}
+
+// Step 2 -> 3: the player is holding all four burger ingredients
+if (global.tutorial_step == 2 && instance_exists(obj_character)) {
+    var inv = obj_character.inventory;
+    if (array_contains(inv, "bun") && array_contains(inv, "patty") && array_contains(inv, "cheese") && array_contains(inv, "lettuce")) {
+        global.tutorial_step = 3;
+    }
+}
+
+// Step 3 -> 4: the player opened the grill
+if (global.tutorial_step == 3 && room == rm_grill) {
+    global.tutorial_step = 4;
+}
+
+// Step 4 -> 5: the player is holding a potato
+if (global.tutorial_step == 4 && instance_exists(obj_character)) {
+    if (array_contains(obj_character.inventory, "fries")) {
+        global.tutorial_step = 5;
+    }
+}
+
+// Step 5 -> 6: the player opened the fry game
+if (global.tutorial_step == 5 && room == rm_fry_game) {
+    global.tutorial_step = 6;
+}

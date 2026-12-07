@@ -19,5 +19,7 @@ if (line_index < array_length(lines)) {
     draw_text_transformed(30, box_top + 10, lines[line_index], text_size, text_size, 0);
 }
 
-// Small reminder in the bottom-right corner of the box
-draw_text(room_width - 150, room_height - 25, "Click to continue");
+// Line the text up from its right side, 20 pixels in from the screen's right edge
+draw_set_halign(fa_right);
+draw_text(room_width - 20, room_height - 25, "Click to continue");
+draw_set_halign(fa_left);   // back to normal for other text
