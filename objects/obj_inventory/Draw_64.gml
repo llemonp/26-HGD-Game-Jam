@@ -30,7 +30,7 @@ for (var i = 0; i < array_length(inv) && i < 4; i++) {
     if (inv[i] == "bun") spr = spr_bun_top;
     if (inv[i] == "cheese") spr = spr_cheese;
     if (inv[i] == "lettuce") spr = spr_lettuce;
-    if (inv[i] == "fries") spr = single_fry;
+    if (inv[i] == "fries") spr = potato;
 
     // Shrink the picture to fit (bigger padding number = smaller icons)
     var padding = 20;
