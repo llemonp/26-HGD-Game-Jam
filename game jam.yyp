@@ -55,6 +55,7 @@
     {"id":{"name":"obj_music","path":"objects/obj_music/obj_music.yy",},},
     {"id":{"name":"obj_order_receipt","path":"objects/obj_order_receipt/obj_order_receipt.yy",},},
     {"id":{"name":"obj_stack_game","path":"objects/obj_stack_game/obj_stack_game.yy",},},
+    {"id":{"name":"obj_start_button","path":"objects/obj_start_button/obj_start_button.yy",},},
     {"id":{"name":"obj_story","path":"objects/obj_story/obj_story.yy",},},
     {"id":{"name":"obj_window","path":"objects/obj_window/obj_window.yy",},},
     {"id":{"name":"obj_zombie_alert","path":"objects/obj_zombie_alert/obj_zombie_alert.yy",},},
@@ -67,6 +68,7 @@
     {"id":{"name":"rm_kitchen","path":"rooms/rm_kitchen/rm_kitchen.yy",},},
     {"id":{"name":"rm_outside_kidnap","path":"rooms/rm_outside_kidnap/rm_outside_kidnap.yy",},},
     {"id":{"name":"rm_outside_restaurant","path":"rooms/rm_outside_restaurant/rm_outside_restaurant.yy",},},
+    {"id":{"name":"rm_start","path":"rooms/rm_start/rm_start.yy",},},
     {"id":{"name":"rm_storage","path":"rooms/rm_storage/rm_storage.yy",},},
     {"id":{"name":"rm_window","path":"rooms/rm_window/rm_window.yy",},},
     {"id":{"name":"snd_bell","path":"sounds/snd_bell/snd_bell.yy",},},
@@ -136,6 +138,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"rm_start","path":"rooms/rm_start/rm_start.yy",},},
     {"roomId":{"name":"rm_forest","path":"rooms/rm_forest/rm_forest.yy",},},
     {"roomId":{"name":"rm_kidnap","path":"rooms/rm_kidnap/rm_kidnap.yy",},},
     {"roomId":{"name":"rm_outside_kidnap","path":"rooms/rm_outside_kidnap/rm_outside_kidnap.yy",},},
