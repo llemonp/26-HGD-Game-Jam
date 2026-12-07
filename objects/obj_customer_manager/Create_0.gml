@@ -22,3 +22,4 @@ required_fries = 0;
 
 receipt_needs_stamp = false;
 receipt_stamped = false;
+stamp_timer = 0;

@@ -1,4 +1,17 @@
 var dt = delta_time / 1000000;
+// The order was sold:
+// wait for the player to click PAID and show the stamp
+if (receipt_needs_stamp) {
+	if (receipt_stamped) {
+		stamp_timer -= dt;
+		if (stamp_timer <= 0) {
+			receipt_needs_stamp = false;
+			receipt_stamped = false;
+			arrival_timer = 0;   // next zombie comes after arrival_delay
+		}
+	}
+	exit;
+}
 
 // Waiting for the next zombie
 if (!customer_active && !receipt_needs_stamp) {

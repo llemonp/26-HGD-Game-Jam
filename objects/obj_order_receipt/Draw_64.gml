@@ -70,6 +70,36 @@ if (room == rm_window && manager.complete_order) {
 
 	// Fries quantity
 	draw_text(870, 270, "x" + string(manager.required_fries));
+	
+	// DONE button / stamp
+	if (manager.receipt_needs_stamp) {
+		draw_set_font(fnt_receipt);
+		draw_set_halign(fa_center);
+		draw_set_valign(fa_middle);
+
+		if (!manager.receipt_stamped) {
+			// Button, lighter when the mouse is over it
+			var mx = device_mouse_x_to_gui(0);
+			var my = device_mouse_y_to_gui(0);
+			var hover = point_in_rectangle(mx, my, btn_x, btn_y, btn_x + btn_w, btn_y + btn_h);
+
+			draw_set_color(hover ? c_red : make_color_rgb(170, 25, 25));
+			draw_rectangle(btn_x, btn_y, btn_x + btn_w, btn_y + btn_h, false);
+			draw_set_color(c_black);
+			draw_rectangle(btn_x, btn_y, btn_x + btn_w, btn_y + btn_h, true);
+			draw_set_color(c_white);
+			draw_text(btn_x + btn_w / 2, btn_y + btn_h / 2, "DONE");
+		}
+		else {
+			// Red stamp across the receipt
+			draw_set_color(c_red);
+			draw_text_transformed(870, 220, "PAID", 2.5, 2.5, 15);
+		}
+
+		// Reset so other text isn't centered
+		draw_set_halign(fa_left);
+		draw_set_valign(fa_top);
+	}
 }
 
 else {
