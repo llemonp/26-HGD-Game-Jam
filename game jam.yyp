@@ -124,6 +124,7 @@
     {"id":{"name":"spr_quit","path":"sprites/spr_quit/spr_quit.yy",},},
     {"id":{"name":"spr_resume","path":"sprites/spr_resume/spr_resume.yy",},},
     {"id":{"name":"spr_slot","path":"sprites/spr_slot/spr_slot.yy",},},
+    {"id":{"name":"spr_start","path":"sprites/spr_start/spr_start.yy",},},
     {"id":{"name":"spr_trigger","path":"sprites/spr_trigger/spr_trigger.yy",},},
     {"id":{"name":"spr_tutorial_header","path":"sprites/spr_tutorial_header/spr_tutorial_header.yy",},},
     {"id":{"name":"spr_tutorial_skip","path":"sprites/spr_tutorial_skip/spr_tutorial_skip.yy",},},
