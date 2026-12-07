@@ -22,7 +22,7 @@ draw_rectangle(mx - 4, bar_y - 5, mx + 4, bar_y + bar_h + 5, false);
 
 // Where the burger sits: middle of the screen, above the bar
 var burger_x = room_width / 2;
-var burger_y = room_height - 150;
+var burger_y = room_height - 200;
 var size = 2.5; // size of the burger
 
 // Go through every ingredient that has landed, one by one

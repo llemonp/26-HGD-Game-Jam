@@ -1,3 +1,3 @@
 if (near) {
-    draw_text(x, y - 40, "E");
+  draw_sprite(spr_prompt_e, 0, x, y - 40);  
 }

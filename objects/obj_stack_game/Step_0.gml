@@ -1,6 +1,6 @@
 if (finished) {
 	wait += 1;
-	if (wait >= 90) room_goto(rm_kitchen);
+	if (wait >= 60) room_goto(rm_kitchen);
 	exit;
 }
 
@@ -51,8 +51,6 @@ if (keyboard_check_pressed(ord("E"))) {
         else if (score_total >= 5) global.burger_rating = "okay";
         else global.burger_rating = "sloppy";
 
-        // A sloppy burger earns a strike
-        if (global.burger_rating == "sloppy") global.strikes += 1;
 
         // Print the results so you can test them
         show_debug_message("Burger: " + global.burger_rating + " (" + string(score_total) + "/10), strikes: " + string(global.strikes));
