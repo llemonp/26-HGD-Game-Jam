@@ -11,14 +11,18 @@ if (!customer_active) {
 		complete_order = false;
 		
 		// Generate random order
-		var order_type = irandom(2);
-
-		needs_burger = (order_type == 0 || order_type == 2);
-		needs_fries = (order_type == 1 || order_type == 2);
+		required_burger = irandom(3);
+		required_fries = irandom(3);
+		
+		// Make sure the zombie orders at least one item
+		if (required_burger == 0 & required_fries == 0) {
+			required_burger = 1;
+		}
+		
 		
 		// testing
-		show_debug_message("Burger needs: " + string(needs_burger));
-		show_debug_message("Fries needs: " + string(needs_fries));
+		show_debug_message("Burger needs: " + string(required_burger));
+		show_debug_message("Fries needs: " + string(required_fries));
 		
 		
 		cooking_time_remaining = cooking_time_limit;
