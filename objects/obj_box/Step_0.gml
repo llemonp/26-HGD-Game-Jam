@@ -1,14 +1,14 @@
+// Check if the player is close to this box
 near = distance_to_object(obj_character) < 32;
 
+// Press E at a box to pick up its ingredient
 if (near && keyboard_check_pressed(ord("E"))) {
-    var inv = obj_character.inventory;
-    var has_it = array_contains(inv, ingredient);
 
-    if (ingredient == "fries") {
-        if (array_length(inv) == 0) array_push(inv, "fries");
-    }
-    else if (!has_it && !array_contains(inv, "fries")) {
+    // Grab the player's inventory list
+    var inv = obj_character.inventory;
+
+    // Only pick it up if there's an empty slot and you don't have it already
+    if (array_length(inv) < 4 && !array_contains(inv, ingredient)) {
         array_push(inv, ingredient);
     }
-    show_debug_message(inv);
 }
