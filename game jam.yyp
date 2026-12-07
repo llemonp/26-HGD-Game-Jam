@@ -69,6 +69,7 @@
     {"id":{"name":"rm_storage","path":"rooms/rm_storage/rm_storage.yy",},},
     {"id":{"name":"rm_window","path":"rooms/rm_window/rm_window.yy",},},
     {"id":{"name":"snd_bell","path":"sounds/snd_bell/snd_bell.yy",},},
+    {"id":{"name":"snd_box","path":"sounds/snd_box/snd_box.yy",},},
     {"id":{"name":"snd_fry","path":"sounds/snd_fry/snd_fry.yy",},},
     {"id":{"name":"snd_grill","path":"sounds/snd_grill/snd_grill.yy",},},
     {"id":{"name":"snd_music","path":"sounds/snd_music/snd_music.yy",},},
