@@ -51,12 +51,12 @@ draw_sprite_ext(spr_tutorial_skip, 0, 20, screen_h - skip_h - 20, skip_size, ski
 
 // Pick the instruction for the current step
 var msg = "";
-if (global.tutorial_step == 0) msg = "A zombie is here! Press E at the counter to check window.";
+if (global.tutorial_step == 0) msg = "A zombie is here! Use A and D to go right and press E at the counter to check window.";
 
 // Step 1: one message while still in the window, another once they leave it
 if (global.tutorial_step == 1) {
     if (room == rm_window) msg = "Order received, top right. Press Q to exit!";
-    else msg = "Use A and D to go right to the storage room.";
+    else msg = "Go right to the storage room.";
 }
 
 if (global.tutorial_step == 2) msg = "Press E on the boxes to grab a patty, bun, lettuce, and cheese.";

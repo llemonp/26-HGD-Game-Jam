@@ -71,7 +71,6 @@ if (global.tutorial_step == 5 && room == rm_kitchen) {
 }
 
 // Step 6: point toward the window
-// Step 6: point toward the window
 if (global.tutorial_step == 6 && room == rm_kitchen) {
     tip_x = 876;
     tip_y = 200;
@@ -94,4 +93,4 @@ var bounce_y = lengthdir_y(bounce, angle - 90);
 
 // Draw the arrow
 var size = 0.36;   // same size as your placed arrow
-draw_sprite_ext(spr_arrow, 0, tip_x + bounce_x, tip_y + bounce_y, size, size, angle, c_white, 1);
+draw_sprite_ext(spr_arrow, 0, tip_x + bounce_x, tip_y + bounce_y, size, size, angle, c_white, 1)
