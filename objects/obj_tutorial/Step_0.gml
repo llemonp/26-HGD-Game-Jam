@@ -1,6 +1,6 @@
-// Once the tutorial is over, just count down the pop-up timer
+// Once the tutorial is over, count down the pop-up timer, but only in the kitchen
 if (global.tutorial_done) {
-    if (survive_timer > 0) survive_timer -= 1;
+    if (room == rm_kitchen && survive_timer > 0) survive_timer -= 1;
     exit;
 }
 

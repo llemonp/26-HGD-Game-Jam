@@ -1,6 +1,6 @@
 // Once the tutorial is over, show the scary pop-up while the timer runs, then nothing
 if (global.tutorial_done) {
-    if (survive_timer > 0) {
+	if (room == rm_kitchen && survive_timer > 0) {
 
         // Shake: move the text a few random pixels each frame
         var shake_x = irandom_range(-4, 4);

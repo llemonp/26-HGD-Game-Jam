@@ -16,7 +16,8 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
     if (global.fries_count < obj_customer_manager.required_fries) order_ready = false;
 
     if (order_ready) {
-		audio_play_sound(snd_zombie, 1, false);   // zombie noise once (false = don't loop)
+        audio_play_sound(snd_zombie, 1, false);   // zombie noise once (false = don't loop)
+
         // Use up the food
         global.burger_count = 0;
         global.fries_count = 0;
@@ -25,17 +26,17 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
         obj_customer_manager.complete_order = true;
         obj_customer_manager.customer_active = false;
         obj_customer_manager.receipt_needs_stamp = true;
-		obj_customer_manager.arrival_timer = 0;
-		
-		// Finish tutorial after successfully serving the zombie, and show the pop-up
-		if (global.tutorial_step == 7) {
-		    global.tutorial_done = true;
-		    obj_tutorial.survive_timer = 150;   // show "SURVIVE THE SHIFT" for about 2.5 seconds
-		}
-		}
+        obj_customer_manager.arrival_timer = 0;
+
+        // Finish the tutorial after serving the first zombie (only once)
+        if (global.tutorial_step == 7 && !global.tutorial_done) {
+            global.tutorial_done = true;
+            obj_tutorial.survive_timer = 150;   // show "SURVIVE THE SHIFT" for about 2.5 seconds
+        }
 
         show_debug_message("Food served!");
     }
     else {
         show_debug_message("You don't have the food yet!");
     }
+}
