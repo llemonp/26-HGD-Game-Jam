@@ -16,6 +16,9 @@ if (near && keyboard_check_pressed(ord("E"))) {
         room_goto(rm_grill);
     }
     else {
-        show_debug_message("You need a bun, patty, cheese and lettuce first!");
+        popup_timer = 120;   // show the pop-up for 120 frames (about 2 seconds)
+		
     }
 }
+// Count the pop-up timer down to 0
+if (popup_timer > 0) popup_timer -= 1;

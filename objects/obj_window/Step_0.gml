@@ -9,11 +9,11 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
     // Start by assuming the order is ready
     var order_ready = true;
 
-    // Not ready if they want a burger and we don't have one
-    if (obj_customer_manager.required_burger && global.burger_count < 1) order_ready = false;
+    // Check burger quantity
+    if (global.burger_count < obj_customer_manager.required_burger) order_ready = false;
 
-    // Not ready if they want fries and we don't have any
-    if (obj_customer_manager.required_fries && global.fries_count < 1) order_ready = false;
+    // Check fries quantity
+    if (global.fries_count < obj_customer_manager.required_fries) order_ready = false;
 
     if (order_ready) {
         // Use up the food
@@ -23,7 +23,8 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
         // Tell the customer manager this zombie is done
         obj_customer_manager.complete_order = true;
         obj_customer_manager.customer_active = false;
-        obj_customer_manager.arrival_timer = 0;
+        obj_customer_manager.receipt_needs_stamp = true;
+		obj_customer_manager.arrival_timer = 0;
 
         show_debug_message("Food served!");
     }

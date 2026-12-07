@@ -1,7 +1,7 @@
 var dt = delta_time / 1000000;
 
 // Waiting for the next zombie
-if (!customer_active) {
+if (!customer_active && !receipt_needs_stamp) {
 	
 	arrival_timer += dt;
 	
