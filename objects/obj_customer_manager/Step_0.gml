@@ -1,4 +1,8 @@
 var dt = delta_time / 1000000;
+
+// No new zombies if game over
+if (game_over_started || room == rm_game_over) exit;
+
 // The order was sold:
 // wait for the player to click PAID and show the stamp
 if (receipt_needs_stamp) {

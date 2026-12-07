@@ -15,3 +15,10 @@ if (instance_exists(obj_customer_manager)) {
 
 // Count the pop-up timer down to 0
 if (popup_timer > 0) popup_timer -= 1;
+
+// No alerts on the game over screen
+if (room == rm_game_over
+    || (instance_exists(obj_customer_manager) && obj_customer_manager.game_over_started)) {
+    popup_timer = 0;
+    exit;
+}
