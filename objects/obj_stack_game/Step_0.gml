@@ -1,6 +1,6 @@
 if (finished) {
 	wait += 1;
-	if (wait >= 90) room_goto(rm_kitchen);
+	if (wait >= 60) room_goto(rm_kitchen);
 	exit;
 }
 
