@@ -16,6 +16,7 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
     if (global.fries_count < obj_customer_manager.required_fries) order_ready = false;
 
     if (order_ready) {
+		audio_play_sound(snd_zombie, 1, false);   // zombie noise once (false = don't loop)
         // Use up the food
         global.burger_count = 0;
         global.fries_count = 0;

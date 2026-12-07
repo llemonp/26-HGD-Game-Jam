@@ -11,3 +11,5 @@ offsets = [];   // how far off-centre each one landed
 
 finished = false;
 wait = 0;
+// Start the sizzling sound, looping, when the stacking game opens
+grill_sound = audio_play_sound(snd_grill, 1, true);   // true = loop
