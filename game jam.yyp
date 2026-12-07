@@ -104,6 +104,8 @@
     {"id":{"name":"spr_prompt_e","path":"sprites/spr_prompt_e/spr_prompt_e.yy",},},
     {"id":{"name":"spr_slot","path":"sprites/spr_slot/spr_slot.yy",},},
     {"id":{"name":"spr_trigger","path":"sprites/spr_trigger/spr_trigger.yy",},},
+    {"id":{"name":"spr_tutorial_header","path":"sprites/spr_tutorial_header/spr_tutorial_header.yy",},},
+    {"id":{"name":"spr_tutorial_skip","path":"sprites/spr_tutorial_skip/spr_tutorial_skip.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
