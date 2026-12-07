@@ -7,7 +7,7 @@ if (global.tutorial_done) {
 // Press T to skip the whole tutorial
 if (keyboard_check_pressed(ord("T"))) {
     global.tutorial_done = true;
-	survive_timer = 150;   // show the pop-up for about 2.5 seconds
+    survive_timer = 150;   // show the pop-up for about 2.5 seconds
 }
 
 // Step 0 -> 1: the player opened the window
@@ -54,6 +54,6 @@ if (global.tutorial_step == 6 && room == rm_window) {
 if (global.tutorial_step == 7 && instance_exists(obj_customer_manager)) {
     if (obj_customer_manager.complete_order || !obj_customer_manager.customer_active) {
         global.tutorial_done = true;
-		survive_timer = 150;   // show the pop-up for about 2.5 seconds
+        survive_timer = 150;   // show the pop-up for about 2.5 seconds
     }
 }

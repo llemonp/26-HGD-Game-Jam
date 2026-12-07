@@ -26,6 +26,11 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
         obj_customer_manager.customer_active = false;
         obj_customer_manager.receipt_needs_stamp = true;
 		obj_customer_manager.arrival_timer = 0;
+		
+		// Finish tutorial after successfully serving the zombie
+		if (global.tutorial_step == 7) {
+		    global.tutorial_done = true;
+		}
 
         show_debug_message("Food served!");
     }
