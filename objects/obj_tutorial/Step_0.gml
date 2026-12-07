@@ -45,3 +45,8 @@ if (global.tutorial_step == 5 && room == rm_fry_game) {
 if (global.tutorial_step == 6 && room == rm_window) {
     global.tutorial_step = 7;
 }
+
+// End tutorial only after submitting the order
+if (global.tutorial_step == 6 && room == rm_window) {
+    global.tutorial_step = 7;
+}
