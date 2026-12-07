@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"eating_burger_2",
   "bboxMode":0,
-  "bbox_bottom":1919,
+  "bbox_bottom":599,
   "bbox_left":0,
-  "bbox_right":3199,
+  "bbox_right":999,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"b804fce8-8a8d-4f9d-b63f-25b47ce48a03","name":"b804fce8-8a8d-4f9d-b63f-25b47ce48a03","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"34f012cf-25cd-460e-9606-6b5741f76414","name":"34f012cf-25cd-460e-9606-6b5741f76414","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":1920,
+  "height":600,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"28b43bfe-8414-48a8-b2da-a983330ec199","blendMode":0,"displayName":"default","isLocked":false,"name":"28b43bfe-8414-48a8-b2da-a983330ec199","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"8fae6ea9-c720-4310-9db4-9bdf12ca0dd2","blendMode":0,"displayName":"default","isLocked":false,"name":"8fae6ea9-c720-4310-9db4-9bdf12ca0dd2","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"eating_burger_2",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b804fce8-8a8d-4f9d-b63f-25b47ce48a03","path":"sprites/eating_burger_2/eating_burger_2.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"77846cf6-7c52-40f0-9c39-b9d2f63e855a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"34f012cf-25cd-460e-9606-6b5741f76414","path":"sprites/eating_burger_2/eating_burger_2.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f1ba1ce4-6da5-4a47-8807-cb3ca078ddba","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":3200,
+  "width":1000,
 }
