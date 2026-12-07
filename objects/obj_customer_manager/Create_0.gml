@@ -1,3 +1,4 @@
+randomise();
 customer_active = false;
 
 // Time between customers (stable for now)
@@ -16,5 +17,5 @@ zombie_type = "solo";
 complete_order = false;
 game_over_started = false;
 
-needs_burger = false;
-needs_fries = false;
+required_burger = 0;
+required_fries = 0;
