@@ -19,9 +19,9 @@
     {"$GMFolder":"","%Name":"character sprites","folderPath":"folders/Sprites/character sprites.yy","name":"character sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"fries","folderPath":"folders/Sprites/fries.yy","name":"fries","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"game_over","folderPath":"folders/Sprites/game_over.yy","name":"game_over","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"spr_zombie","folderPath":"folders/Sprites/spr_zombie.yy","name":"spr_zombie","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"kidnap","folderPath":"folders/Sprites/kidnap.yy","name":"kidnap","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"kitchen","folderPath":"folders/Sprites/kitchen.yy","name":"kitchen","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"spr_zombie","folderPath":"folders/Sprites/spr_zombie.yy","name":"spr_zombie","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"storage","folderPath":"folders/Sprites/storage.yy","name":"storage","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
@@ -31,7 +31,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"game jam",
   "resources":[
@@ -109,7 +109,6 @@
     {"id":{"name":"spr_popup_ingredients","path":"sprites/spr_popup_ingredients/spr_popup_ingredients.yy",},},
     {"id":{"name":"spr_popup_zombie","path":"sprites/spr_popup_zombie/spr_popup_zombie.yy",},},
     {"id":{"name":"spr_prompt_e","path":"sprites/spr_prompt_e/spr_prompt_e.yy",},},
-    {"id":{"name":"spr_skull_stamp","path":"sprites/spr_skull_stamp/spr_skull_stamp.yy",},},
     {"id":{"name":"spr_slot","path":"sprites/spr_slot/spr_slot.yy",},},
     {"id":{"name":"spr_trigger","path":"sprites/spr_trigger/spr_trigger.yy",},},
     {"id":{"name":"spr_tutorial_header","path":"sprites/spr_tutorial_header/spr_tutorial_header.yy",},},
