@@ -32,7 +32,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"game jam",
   "resources":[
@@ -46,6 +46,7 @@
     {"id":{"name":"obj_customer_manager","path":"objects/obj_customer_manager/obj_customer_manager.yy",},},
     {"id":{"name":"obj_deep_fryer","path":"objects/obj_deep_fryer/obj_deep_fryer.yy",},},
     {"id":{"name":"obj_fade","path":"objects/obj_fade/obj_fade.yy",},},
+    {"id":{"name":"obj_fry_sound","path":"objects/obj_fry_sound/obj_fry_sound.yy",},},
     {"id":{"name":"obj_fry_spawner","path":"objects/obj_fry_spawner/obj_fry_spawner.yy",},},
     {"id":{"name":"obj_fry","path":"objects/obj_fry/obj_fry.yy",},},
     {"id":{"name":"obj_grill","path":"objects/obj_grill/obj_grill.yy",},},
@@ -69,7 +70,11 @@
     {"id":{"name":"rm_storage","path":"rooms/rm_storage/rm_storage.yy",},},
     {"id":{"name":"rm_window","path":"rooms/rm_window/rm_window.yy",},},
     {"id":{"name":"snd_bell","path":"sounds/snd_bell/snd_bell.yy",},},
+    {"id":{"name":"snd_box","path":"sounds/snd_box/snd_box.yy",},},
+    {"id":{"name":"snd_fry","path":"sounds/snd_fry/snd_fry.yy",},},
+    {"id":{"name":"snd_grill","path":"sounds/snd_grill/snd_grill.yy",},},
     {"id":{"name":"snd_music","path":"sounds/snd_music/snd_music.yy",},},
+    {"id":{"name":"snd_zombie","path":"sounds/snd_zombie/snd_zombie.yy",},},
     {"id":{"name":"back_left_step","path":"sprites/back_left_step/back_left_step.yy",},},
     {"id":{"name":"back_right_step","path":"sprites/back_right_step/back_right_step.yy",},},
     {"id":{"name":"back","path":"sprites/back/back.yy",},},

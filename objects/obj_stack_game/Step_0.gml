@@ -1,6 +1,10 @@
 if (finished) {
 	wait += 1;
-	if (wait >= 60) room_goto(rm_kitchen);
+	// When the pause is over, stop the sizzle and go back to the kitchen
+if (wait >= 60) {
+    audio_stop_sound(grill_sound);
+    room_goto(rm_kitchen);
+}
 	exit;
 }
 
@@ -53,7 +57,7 @@ if (keyboard_check_pressed(ord("E"))) {
 
 
         // Print the results so you can test them
-        show_debug_message("Burger: " + global.burger_rating + " (" + string(score_total) + "/10), strikes: " + string(global.strikes));
+        show_debug_message("Burger: " + global.burger_rating + " (" + string(score_total) + "/10)");
 
         // Show the finished burger for a moment before going back
         finished = true;

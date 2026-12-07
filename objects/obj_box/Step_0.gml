@@ -10,5 +10,6 @@ if (near && keyboard_check_pressed(ord("E"))) {
     // Only pick it up if there's an empty slot and you don't have it already
     if (array_length(inv) < 4 && !array_contains(inv, ingredient)) {
         array_push(inv, ingredient);
+		audio_play_sound(snd_box, 1, false);   // box opening sound once
     }
 }
