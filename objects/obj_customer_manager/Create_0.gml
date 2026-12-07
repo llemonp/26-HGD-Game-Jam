@@ -2,7 +2,7 @@ randomise();
 customer_active = false;
 
 // Time between customers (stable for now)
-arrival_delay = 4;
+arrival_delay = 2;
 arrival_timer = 0;
 
 cooking_time_limit = 60;
@@ -22,3 +22,4 @@ required_fries = 0;
 
 receipt_needs_stamp = false;
 receipt_stamped = false;
+stamp_timer = 0;
