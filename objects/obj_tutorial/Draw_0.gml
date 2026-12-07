@@ -70,6 +70,20 @@ if (global.tutorial_step == 5 && room == rm_kitchen) {
     tip_y = obj_deep_fryer.y;
 }
 
+// Step 6: point toward the window
+// Step 6: point toward the window
+if (global.tutorial_step == 6 && room == rm_kitchen) {
+    tip_x = 876;
+    tip_y = 200;
+    angle = 0;
+}
+
+// Step 7: point down at the window interaction point
+if (global.tutorial_step == 7 && room == rm_window) {
+    tip_x = obj_window.x + obj_window.sprite_width / 2;
+    tip_y = obj_window.y;
+}
+
 // If this step has no arrow, stop here
 if (tip_x == -1) exit;
 

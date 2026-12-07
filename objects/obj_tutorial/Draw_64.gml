@@ -1,8 +1,8 @@
 // Hide the tutorial once it's finished or skipped
 if (global.tutorial_done) exit;
 
-// Only show the tutorial in the kitchen and storage room
-if (room != rm_kitchen && room != rm_storage) exit;
+// Only show the tutorial in the kitchen, storage, and window
+if (room != rm_kitchen && room != rm_storage && room != rm_window) exit;
 
 // Screen size
 var screen_w = display_get_gui_width();
@@ -29,6 +29,8 @@ if (global.tutorial_step == 2) msg = "Press E on the boxes to grab the needed in
 if (global.tutorial_step == 3) msg = "Go back to the kitchen and press E at the grill to cook!";
 if (global.tutorial_step == 4) msg = "Now go back to storage and grab a potato.";
 if (global.tutorial_step == 5) msg = "Press E at the fryer to make fries!";
+if (global.tutorial_step == 6) msg = "Return to the window to serve the customer!";
+if (global.tutorial_step == 7) msg = "Press E to submit the order!";
 
 // Text settings
 var text_size = 1.5;

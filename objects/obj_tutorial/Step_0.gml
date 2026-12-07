@@ -40,3 +40,8 @@ if (global.tutorial_step == 4 && instance_exists(obj_character)) {
 if (global.tutorial_step == 5 && room == rm_fry_game) {
     global.tutorial_step = 6;
 }
+
+// Step 6 -> 7: the player returns to the window
+if (global.tutorial_step == 6 && room == rm_window) {
+    global.tutorial_step = 7;
+}
