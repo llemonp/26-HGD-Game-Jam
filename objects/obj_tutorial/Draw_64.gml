@@ -10,7 +10,7 @@ var screen_h = display_get_gui_height();
 var mid_x = screen_w / 2;
 
 // How big each one is drawn (1 = normal, 0.5 = half size)
-var header_size = 0.7;
+var header_size = 0.55;
 var skip_size = 0.4;
 
 // Draw the TUTORIAL header at the top center
