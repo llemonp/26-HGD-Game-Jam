@@ -11,13 +11,16 @@ if (near && keyboard_check_pressed(ord("E"))) {
         // Save the current room before leaving
         global.return_room = room;
 
-        // Use up the ingredients
-        obj_character.inventory = [];
+        // Use up just one potato (find it in the list and remove only that one)
+        array_delete(inv, array_get_index(inv, "fries"), 1);
 
         // Go cook
         room_goto(rm_fry_game);
     }
     else {
-        show_debug_message("You need some potatoes to make fries!");
+        popup_timer = 120;   // show the "get all the ingredients" pop-up for about 2 seconds
     }
 }
+
+// Count the pop-up timer down to 0
+if (popup_timer > 0) popup_timer -= 1;

@@ -9,9 +9,13 @@ if (near && keyboard_check_pressed(ord("E"))) {
 	    // Testing: print which box this is and what you're holding
     show_debug_message("Box gives: " + ingredient + " | Holding: " + string(inv));
 
-    // Only pick it up if there's an empty slot and you don't have it already
-    if (array_length(inv) < 4 && !array_contains(inv, ingredient)) {
+        // Fries (potatoes) can stack up, other ingredients only one each
+    var can_take = (ingredient == "fries") || !array_contains(inv, ingredient);
+
+    // Only pick it up if there's an empty slot and it's allowed
+    if (array_length(inv) < 4 && can_take) {
         array_push(inv, ingredient);
-		audio_play_sound(snd_box, 1, false);   // box opening sound once
+        audio_play_sound(snd_box, 1, false);   // box opening sound once
+    
     }
 }
