@@ -23,10 +23,7 @@ draw_rectangle(mx - 4, bar_y - 5, mx + 4, bar_y + bar_h + 5, false);
 // Where the burger sits: middle of the screen, above the bar
 var burger_x = room_width / 2;
 var burger_y = room_height - 150;
-var size = 3.5; // size of the burger
-
-// Draw the bottom bun first, as the base
-draw_sprite_ext(spr_bun_bottom, 0, burger_x, burger_y, size, size, 0, c_white, 1);
+var size = 2.5; // size of the burger
 
 // Go through every ingredient that has landed, one by one
 for (var i = 0; i < array_length(dropped); i++) {
@@ -35,13 +32,14 @@ for (var i = 0; i < array_length(dropped); i++) {
     var spr = spr_patty;
     if (dropped[i] == "cheese") spr = spr_cheese;
     if (dropped[i] == "lettuce") spr = spr_lettuce;
-    if (dropped[i] == "bun") spr = spr_bun_top;
+    if (dropped[i] == "bun" && i == 0) spr = spr_bun_bottom;
+    if (dropped[i] == "bun" && i > 0) spr = spr_bun_top;
 
      // Shift it sideways if it landed off-centre
     var stack_x = burger_x + offsets[i] * 3;
 
     // Each new layer sits 20 pixels higher than the one below it
-    var stack_y = burger_y - (i + 1) * 50;
+    var stack_y = burger_y - i * 20 * size;
 
     // Draw this layer
     draw_sprite_ext(spr, 0, stack_x, stack_y, size, size, 0, c_white, 1);

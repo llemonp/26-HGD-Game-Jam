@@ -1,4 +1,4 @@
-layers = ["patty", "cheese", "lettuce", "bun"];
+layers = ["bun", "patty", "cheese", "lettuce", "bun"];   // drop order: bottom bun first, top bun last
 current = 0;
 marker = 0;
 marker_speed = 1.2;   // starts slower so the first drop is easy

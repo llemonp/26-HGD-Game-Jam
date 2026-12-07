@@ -40,25 +40,24 @@ if (keyboard_check_pressed(ord("E"))) {
     marker_speed += 0.65;
     zone = max(zone - 2.5, 3);   // never smaller than 3
 
-    // After the last layer (the bun), rate the burger and go back to the kitchen
+       // After the last layer (the top bun), rate the burger
     if (current >= array_length(layers)) {
-		
-		// Update the count of burger made
-		global.burger_count += 1;
-		show_debug_message("Burgers: " + string(global.burger_count));
 
-        // Turn the total points (0 to 8) into a rating
-        if (score_total >= 7) global.burger_rating = "great";
-        else if (score_total >= 4) global.burger_rating = "okay";
+        // The player now has a burger ready to serve
+        global.burger_count += 1;
+
+        // Turn the total points (0 to 10) into a rating
+        if (score_total >= 8) global.burger_rating = "great";
+        else if (score_total >= 5) global.burger_rating = "okay";
         else global.burger_rating = "sloppy";
 
         // A sloppy burger earns a strike
         if (global.burger_rating == "sloppy") global.strikes += 1;
 
         // Print the results so you can test them
-        show_debug_message("Burger: " + global.burger_rating + " (" + string(score_total) + "/8), strikes: " + string(global.strikes));
+        show_debug_message("Burger: " + global.burger_rating + " (" + string(score_total) + "/10), strikes: " + string(global.strikes));
 
+        // Show the finished burger for a moment before going back
         finished = true;
-		global.burger_count += 1;   // the player now has a burger ready to serve
     }
 }
