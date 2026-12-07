@@ -12,7 +12,7 @@ if (!shift_finished) {
 		image_index = 3;
 		
 		with (obj_fade) {
-			target_room = rm_game_over;
+			target_room = rm_win_1;
 			fade_state = 1;
 		}
 		
