@@ -32,4 +32,4 @@ x += move * move_speed;
 
 // Keep bucket inside room
 var half_width = sprite_get_width(sprite_index) * abs(image_xscale) / 2;
-x = clamp(x, half_width, room_width - half_width);
+x = clamp(x, 0, room_width);

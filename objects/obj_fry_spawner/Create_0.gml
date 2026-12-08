@@ -1,2 +1,2 @@
 spawn_timer = 0;
-spawn_interval = 20;
+spawn_interval = room_speed * .2;
