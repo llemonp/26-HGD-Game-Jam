@@ -5,7 +5,7 @@ customer_active = false;
 arrival_delay = 2;
 arrival_timer = 0;
 
-cooking_time_limit = 60;
+cooking_time_limit = 90;
 cooking_time_remaining = 0;
 
 customer_served = 0;
