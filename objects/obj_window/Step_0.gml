@@ -37,6 +37,10 @@ if (keyboard_check_pressed(ord("E")) && obj_customer_manager.customer_active) {
         show_debug_message("Food served!");
     }
     else {
+		alert_timer = alert_time;   // show "COOK MORE FOOD"
         show_debug_message("You don't have the food yet!");
     }
 }
+
+// Count the alert down
+if (alert_timer > 0) alert_timer -= 1;
