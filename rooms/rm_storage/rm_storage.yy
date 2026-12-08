@@ -46,7 +46,7 @@
     "Height":600,
     "inheritRoomSettings":false,
     "persistent":false,
-    "Width":1300,
+    "Width":1500,
   },
   "sequenceId":null,
   "views":[
