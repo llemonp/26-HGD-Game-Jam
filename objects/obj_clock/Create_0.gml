@@ -1,6 +1,6 @@
 persistent = true;
 
-shift_duration = 8 * 60;
+shift_duration = 8 * 30;
 shift_elapsed = 0;
 
 image_speed = 0;
